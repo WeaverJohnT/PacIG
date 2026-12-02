@@ -73,7 +73,7 @@
     .section-head p { margin-top:16px; }
 
     /* Buttons */
-    .btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; font:600 16px var(--font-body); text-decoration:none; padding:15px 28px; border-radius:999px; border:2px solid transparent; cursor:pointer; transition:transform .15s, box-shadow .15s, background .15s; }
+    .btn { white-space:nowrap; display:inline-flex; align-items:center; justify-content:center; gap:8px; font:600 16px var(--font-body); text-decoration:none; padding:15px 28px; border-radius:999px; border:2px solid transparent; cursor:pointer; transition:transform .15s, box-shadow .15s, background .15s; }
     .btn:hover { transform:translateY(-2px); }
     .btn-coral { background:var(--coral); color:#fff; box-shadow:0 8px 20px rgba(255,107,74,.32); }
     .btn-coral:hover { background:var(--coral-dark); }
@@ -87,13 +87,13 @@
     .nav-inner { height:100%; display:flex; align-items:center; justify-content:space-between; gap:24px; }
     .logo { display:flex; align-items:center; gap:12px; text-decoration:none; }
     .logo-mark { width:42px; height:42px; border-radius:13px; background:var(--turq); display:grid; place-items:center; }
-    .logo-text { font-family:var(--font-display); font-size:22px; font-weight:700; color:var(--deep); line-height:1; }
+    .logo-text { white-space:nowrap; font-family:var(--font-display); font-size:22px; font-weight:700; color:var(--deep); line-height:1; }
     .logo-text small { display:block; font:600 10px var(--font-body); letter-spacing:.2em; text-transform:uppercase; color:var(--ocean); margin-top:4px; }
-    .nav-links { display:flex; align-items:center; gap:30px; list-style:none; }
-    .nav-links a { text-decoration:none; font-weight:500; font-size:16px; color:var(--ink); }
+    .nav-links { display:flex; align-items:center; gap:28px; list-style:none; }
+    .nav-links a { white-space:nowrap; text-decoration:none; font-weight:500; font-size:16px; color:var(--ink); }
     .nav-links a:hover { color:var(--ocean); }
     .nav-actions { display:flex; align-items:center; gap:18px; }
-    .nav-phone { text-decoration:none; font-weight:600; color:var(--deep); font-size:16px; }
+    .nav-phone { white-space:nowrap; text-decoration:none; font-weight:600; color:var(--deep); font-size:16px; }
     .nav-cta { padding:11px 22px; font-size:15px; }
     .hamburger { display:none; background:none; border:0; width:44px; height:44px; cursor:pointer; flex-direction:column; justify-content:center; align-items:center; gap:5px; }
     .hamburger span { width:24px; height:2.5px; background:var(--deep); border-radius:2px; }
@@ -318,10 +318,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <li><a href="#loans">Loans</a></li>
       <li><a href="#islands">Islands</a></li>
       <li><a href="#how">How it works</a></li>
-      <li><a href="#deals">Deal examples</a></li>
       <li><a href="#about">About</a></li>
       <li><a href="#faq">FAQ</a></li>
-      <li><a href="https://funding.pacig.com">Business loans</a></li>
     </ul>
     <div class="nav-actions">
       <a href="tel:8085232000" class="nav-phone">808-523-2000</a>
@@ -546,10 +544,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="contact-layout fade-up">
       <div class="contact-photo" role="img" aria-label="Bright Oʻahu coastline"></div>
       <div class="contact-info">
-        <h2>Visit or call our Honolulu office</h2>
+        <h2>Let’s talk about your property</h2>
         <div class="contact-row"><span class="ci"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6A19.79 19.79 0 012.12 4.18 2 2 0 014.11 2h3a2 2 0 012 1.72c.13.96.36 1.9.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0122 16.92z"/></svg></span><span><b>Phone</b><a href="tel:8085232000">808-523-2000</a></span></div>
-        <div class="contact-row"><span class="ci"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></span><span><b>The Old King Kalākaua Building</b>1407 Kalākaua Avenue, Honolulu, HI 96826<br /><a href="https://maps.google.com/?q=1407+Kalakaua+Ave+Honolulu+HI">Get directions →</a></span></div>
-        <div class="contact-row"><span class="ci"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span><b>Hours</b>Open 7 days a week, by appointment</span></div>
+        <div class="contact-row"><span class="ci"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></span><span><b>Meetings by appointment only</b>We meet borrowers at a convenient location near the property.</span></div>
+        <div class="contact-row"><span class="ci"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span><b>Availability</b>7 days a week, by appointment</span></div>
         <a href="/apply" class="btn btn-coral" style="margin-top:10px">Get my quote →</a>
       </div>
     </div>
@@ -580,7 +578,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </div>
       <div><h4>Loans</h4><ul><li><a href="#loans">Fix &amp; flip</a></li><li><a href="#loans">Bridge</a></li><li><a href="#loans">Construction</a></li><li><a href="/apply">Do I qualify?</a></li><li><a href="https://funding.pacig.com">Business funding</a></li></ul></div>
       <div><h4>Company</h4><ul><li><a href="#about">About</a></li><li><a href="#how">How it works</a></li><li><a href="#faq">FAQ</a></li><li><a href="/apply">Apply now</a></li><li><a href="#contact">Contact</a></li></ul></div>
-      <div><h4>Reach us</h4><ul><li><a href="tel:8085232000">808-523-2000</a></li><li>The Old King Kalākaua Building<br />1407 Kalākaua Avenue<br />Honolulu, HI 96826</li><li>Open 7 days · by appointment</li></ul></div>
+      <div><h4>Reach us</h4><ul><li><a href="tel:8085232000">808-523-2000</a></li><li>Honolulu, Hawaiʻi</li><li>Meetings by appointment only</li></ul></div>
     </div>
     <div class="foot-bottom"><span>© 2026 Pac I G Capital LLC · Pacific Investment Group LLC</span><span>Oʻahu · Maui · Hawaiʻi Island · Kauaʻi · Molokaʻi · Lānaʻi</span></div>
   </div>
